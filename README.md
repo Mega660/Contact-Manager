@@ -23,17 +23,17 @@ This project demonstrates key programming concepts such as:
 * String Searching
 * Menu-Driven Applications
 
-# 🚀 Features
+#  Features
 
-✔ Add new contacts
-✔ View all saved contacts
-✔ Search contacts by name or phone number
-✔ Edit existing contacts
-✔ Delete contacts
-✔ Automatic file saving
-✔ Persistent storage using a text file
+ Add new contacts
+ View all saved contacts
+ Search contacts by name or phone number
+ Edit existing contacts
+ Delete contacts
+ Automatic file saving
+ Persistent storage using a text file
 
-# 🛠 Technologies Used
+#  Technologies Used
 
 * C++
 * Standard Template Library (STL)
